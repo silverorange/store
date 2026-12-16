@@ -21,6 +21,9 @@ class StoreGiftCertificateRadioList extends SwatRadioList
     {
         parent::__construct($id);
 
+        $yui = new SwatYUI(['dom', 'event']);
+        $this->html_head_entry_set->addEntrySet($yui->getHtmlHeadEntrySet());
+
         $this->addJavaScript(
             'packages/store/javascript/store-gift-certificate-radio-list.js'
         );

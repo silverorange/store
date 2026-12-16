@@ -990,7 +990,7 @@ class StoreProductPage extends StorePage
     public function finalize()
     {
         parent::finalize();
-        $yui = new SwatYUI(['event']);
+        $yui = new SwatYUI(['dom', 'event', 'animation']);
         $this->layout->addHtmlHeadEntrySet($yui->getHtmlHeadEntrySet());
 
         $this->layout->addHtmlHeadEntry(
