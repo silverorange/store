@@ -225,7 +225,7 @@ abstract class StoreCheckoutAddressPage extends StoreCheckoutEditPage
             'packages/store/styles/store-checkout-address-page.css'
         );
 
-        $yui = new SwatYUI(['dom', 'event']);
+        $yui = new SwatYUI(['dom', 'event', 'animation']);
         $this->layout->addHtmlHeadEntrySet($yui->getHtmlHeadEntrySet());
         $this->layout->addHtmlHeadEntry(
             'packages/store/javascript/store-checkout-page.js'
